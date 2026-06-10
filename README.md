@@ -46,7 +46,7 @@ Convert currencies instantly with real-time exchange rates and a modern Glassmor
 ## 🛠️ Installation
 
 ```bash
-git clone https://github.com/your-username/currency-converter.git
+git clone https://github.com/sumitkumar2374/currency-converter.git
 cd currency-converter
 ```
 
