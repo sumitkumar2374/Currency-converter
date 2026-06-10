@@ -1,0 +1,205 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+
+  background: linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2,
+    #6b73ff
+  );
+
+  padding: 20px;
+}
+
+.container {
+  width: 400px;
+  padding: 2rem;
+
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.2),
+    inset 0 0 10px rgba(255, 255, 255, 0.1);
+
+  color: white;
+}
+
+.container {
+  transition: all 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+}
+
+.container h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+}
+
+form {
+  margin-top: 1rem;
+}
+
+.amount p,
+.from p,
+.to p {
+  margin-bottom: 8px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+form input {
+  width: 100%;
+  height: 3rem;
+
+  padding: 0 12px;
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+
+  backdrop-filter: blur(10px);
+}
+
+form input:focus {
+  border-color: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+  outline: none;
+}
+
+form input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.dropdown {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-top: 2rem;
+}
+
+.dropdown i {
+  font-size: 1.4rem;
+  color: white;
+  margin-top: 1.5rem;
+  transition: transform 0.4s ease;
+}
+
+.dropdown i:hover {
+  transform: rotate(180deg);
+}
+
+.select-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 8px;
+
+  background: rgba(255, 255, 255, 0.12);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+
+  backdrop-filter: blur(10px);
+}
+
+.select-container img {
+  width: 32px;
+  height: 32px;
+}
+
+.select-container select {
+  border: none;
+  outline: none;
+
+  background: transparent;
+  color: white;
+
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.select-container select option {
+  color: black;
+}
+
+.msg {
+  margin: 2rem 0;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+form button {
+  width: 100%;
+  height: 3.2rem;
+
+  border: none;
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.18);
+  color: white;
+
+  font-size: 1rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  backdrop-filter: blur(10px);
+
+  transition: all 0.3s ease;
+}
+
+form button:hover {
+  transform: translateY(1px);
+
+  background: rgba(255, 255, 255, 0.25);
+
+  box-shadow:
+    0 8px 10px rgba(255, 255, 255, 0.15),
+    0 0 10px rgba(255, 255, 255, 0.3);
+}
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(80px);
+  z-index: -1;
+}
+
+body::before {
+  width: 250px;
+  height: 250px;
+  background: rgba(255, 255, 255, 0.25);
+  top: 10%;
+  left: 10%;
+}
+
+body::after {
+  width: 300px;
+  height: 300px;
+  background: rgba(0, 0, 0, 0.15);
+  bottom: 10%;
+  right: 10%;
+}
