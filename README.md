@@ -2,6 +2,12 @@
 
 Convert currencies instantly with real-time exchange rates and a modern Glassmorphism-inspired user interface.
 
+## 🚀 Live Project Preview
+
+<p align="center">
+  <img src="preview.png" alt="Project Preview" width="90%">
+</p>
+
 ## ✨ Highlights
 
 🔹 Real-time currency conversion
